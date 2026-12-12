@@ -144,4 +144,4 @@ Distribué sous licence MIT. Voir le fichier [LICENSE](LICENSE).
 
 ## 👤 Auteur
 
-**VOTRE NOM** — [HAmza13-g](https://github.com/VOTRE-PSEUDO)
+[Greche Hamza](https://github.com/HAmza13-g)
